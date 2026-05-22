@@ -1,0 +1,10 @@
+selenium
+pip
+attrs
+PySocks
+redis
+python-dotenv
+requests
+twilio
+beautifulsoup4
+datetime
